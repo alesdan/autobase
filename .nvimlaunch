@@ -2,7 +2,7 @@
   "commands": [
     {
       "name": "API Server",
-      "cmd": "uv run python -m src.serve"
+      "cmd": "uv run ./src/serve.py"
     },
 		{
 			"name": "Dev container",
