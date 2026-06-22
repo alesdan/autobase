@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Программа для Автобазы"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "environs>=15.0.1",
+]
 
 [dependency-groups]
 dev = [
