@@ -3,6 +3,10 @@
     {
       "name": "API Server",
       "cmd": "uv run python -m src.serve"
-    }
+    },
+		{
+			"name": "Dev container",
+			"cmd": "docker compose up"
+		}
   ]
 }
