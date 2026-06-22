@@ -1,5 +1,4 @@
-def main():
-    print("Hello from autobase!")
+def main() -> None: ...
 
 
 if __name__ == "__main__":
