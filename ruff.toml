@@ -43,3 +43,4 @@ select = [
     "UP",
     "W"
 ]
+extend-ignore = ["S101"]
