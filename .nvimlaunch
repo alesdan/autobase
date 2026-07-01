@@ -7,6 +7,10 @@
 		{
 			"name": "Dev container",
 			"cmd": "docker compose up"
+		},
+		{
+			"name": "Dev test container",
+			"cmd": "docker compose --file compose.test.yaml --env-file .env.test up"
 		}
   ]
 }

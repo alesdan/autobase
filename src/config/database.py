@@ -7,7 +7,7 @@ class DatabaseSettings:
     db_user: str = env.str("POSTGRES_DB_USER")
     db_password: str = env.str("POSTGRES_DB_PASSWORD")
     db_name: str = env.str("POSTGRES_DB_NAME")
-    db_echo: bool = env.bool("DATABASE_ECHO")
+    db_echo: bool = env.bool("DATABASE_ECHO", default=False)
 
     @property
     def database_url(self) -> str:
